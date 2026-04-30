@@ -3,6 +3,13 @@ import dotenv from "dotenv";
 import cors from "cors";
 import mongoose from "mongoose";
 import itemRoutes from "./routes/itemRoutes.js";
+// backend/server.js
+
+import dns from "dns";
+// ... other imports
+
+// DNS Configuration
+dns.setServers(["0.0.0.0", "8.8.8.8"]);
 
 dotenv.config();
 

@@ -7,6 +7,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       category: "",
       price: "",
       description: "",
+      brandname: "",
       imageUrl: "",
     }
   );
@@ -48,6 +49,13 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         name="description"
         rows="4"
         value={formData.description}
+        onChange={handleChange}
+        required
+      />
+      <label>Brand</label>
+      <textarea
+        name="brandname"
+        value={formData.brandname}
         onChange={handleChange}
         required
       />
